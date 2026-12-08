@@ -34,6 +34,7 @@
 
 | Project | Stack | Description | Status |
 | :--- | :--- | :--- | :--- |
+| [**career-ops-cn-intern-preset**](https://github.com/liuye0209/career-ops-cn-intern-preset)<br><sub>career-ops 国内技术实习生本土化预设</sub> | `AI Agents` `YAML` `Markdown` | Zero-intrusion user-layer preset for career-ops tailored for China tech interns, covering internship scoring, CN ATS rules, and anti-AI-slop Chinese outreach. | ![Released](https://img.shields.io/badge/v1.0.0-16A34A?style=flat-square) |
 | **Mobile C++ Learning Companion**<br><sub>移动端 C++ 辅助学习应用</sub> | `Android` `C++` | A mobile app designed to make learning C++ syntax, core concepts, and daily practice smoother on the go. | ![WIP](https://img.shields.io/badge/In_Progress-2563EB?style=flat-square) |
 | **AI Office Automation Workflows**<br><sub>AI 自动化办公工作流</sub> | `Python` `AI Agents` `MCP` | Modular agentic pipelines and MCP-powered integrations for automating repetitive document and productivity tasks. | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
 | **Interactive Visual Novel Project**<br><sub>个人视觉小说独立游戏项目</sub> | `Game Dev` `UI & Scripting` | Developing an original interactive visual novel featuring custom UI galleries, voice integration, and narrative scripting. | ![Building](https://img.shields.io/badge/Building-7C3AED?style=flat-square) |
