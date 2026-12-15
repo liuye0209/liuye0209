@@ -18,7 +18,7 @@
 | 项目 | 技术栈 | 定位与核心工程亮点 |
 | :--- | :--- | :--- |
 | [**gemini-pet**](https://github.com/liuye0209/gemini-pet) (`v2.1.2`) | `TypeScript` `Tauri v2` `Vitest` | 轻量级 macOS Apple Silicon 桌面宠物应用，采用透明 Retina WebP 精灵表与原生输入监听实现后台失焦直呼右键面板；静置 CPU 从约 5.7% 降至 **1.5%–2.1%**（私有内存约 28 MB）。 |
-| [**swiftbar-ai-quota**](https://github.com/liuye0209/swiftbar-ai-quota) (`v1.1.0`) | `Python` `SwiftBar` `GitHub Actions` | 零依赖 macOS 状态栏配额与本地 Token 统计工具（支持 Antigravity、Gemini CLI、Codex CLI），模块化拆分并配备 CI、单元测试与本地隐私隔离机制。 |
+| [**swiftbar-ai-quota**](https://github.com/liuye0209/swiftbar-ai-quota) (`v1.2.0`) | `Python` `SwiftBar` `GitHub Actions` | 零依赖 macOS 状态栏配额与本地 Token 统计工具（支持 Antigravity、Gemini CLI、Codex CLI），模块化拆分并配备 CI、单元测试与本地隐私隔离机制。 |
 | [**agent-compaction-preset**](https://github.com/liuye0209/agent-compaction-preset) | `JavaScript` `Node.js CLI` `CI` | 零运行时依赖 CLI，用统一策略配置 6 大编码 Agent（OpenCode、DSH、Codex CLI、Claude Code、Gemini CLI、Qwen Code）原生上下文压缩参数，显式区分 `full` / `partial` 能力并提供备份、校验与恢复机制。 |
 | [**dsh-contextpilot**](https://github.com/liuye0209/dsh-contextpilot) (`v1.0.0`) | `JavaScript` `Node.js` `Local JSON` | 面向 DeepSeek Harness 的本地优先记忆、项目隔离检索与显式上下文预算优化插件；支持原子写入、损坏恢复、凭据过滤与原始压缩档案保留。 |
 | [**soft-raster**](https://github.com/liuye0209/soft-raster) | `C++` `Software Graphics` | 纯标准 C++、零第三方库、零 OpenGL 的 6 关软光栅渲染器（Bresenham 线段、z-buffer + 纹理、切线空间法线贴图、Phong 高光、阴影贴图），每关内置确定性数值门禁与退出码验收。 |
