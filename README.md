@@ -1,69 +1,52 @@
-# Hi, I'm Ye Liu (刘烨)
+English | [简体中文](./README.zh-CN.md)
 
-**Software Engineering Undergrad · AI Application Builder · Systems Learner**  
-*大一软件工程本科生 · 专注于 AI 应用开发、自动化工作流与底层编程*
+# Ye Liu (刘烨)
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-liuye0209-181717?style=flat-square&logo=github)](https://github.com/liuye0209)
-[![Focus](https://img.shields.io/badge/Focus-AI_Agents_%26_Systems-0F172A?style=flat-square)]()
-[![Status](https://img.shields.io/badge/Open_to-Software_%2F_AI_Internships-16A34A?style=flat-square)]()
+**Software Engineering Undergrad · AI Agent Tooling, Developer CLIs & Systems Fundamentals**
 
----
-
-### `> whoami`
-
-- Freshman majoring in **Software Engineering**, building at the intersection of **AI Agent ecosystems** and **low-level programming**.
-- Active **open-source contributor**, submitting PRs to AI tools, developer plugins, and workflow ecosystems.
-- Continuously strengthening **C++** and systems fundamentals while shipping practical projects in **Python** and **Android**.
-- 热衷于把 AI 自动化工作流与扎实的基础工程能力结合起来，通过持续开源协作与个人项目打磨工程实践。
+- Builds local-first developer tools, cross-agent CLIs, macOS utilities, and desktop apps in **TypeScript**, **Python**, **Node.js**, and **C++**.
+- Prioritizes verifiable engineering tradeoffs: zero-dependency runtimes, atomic state recovery, measured idle footprint, and deterministic test gates.
+- Active open-source contributor with **5 merged PRs** across AI tooling and workflow repositories (`career-ops`, `ppt-master`, `agy-fast`, `antigravity-plugin-context-mode`).
+- Open to **Software Engineering / AI Engineering Internships**.
 
 ---
 
-### Tech Stack
+## Featured Projects
 
-| Domain | Technologies & Tools |
+> All six repositories below are public, pinned, and directly verifiable.
+
+| Project | Stack | Engineering Focus & Highlights |
+| :--- | :--- | :--- |
+| [**gemini-pet**](https://github.com/liuye0209/gemini-pet) (`v2.1.2`) | `TypeScript` `Tauri v2` `Vitest` | Lightweight macOS Apple Silicon desktop pet using transparent Retina WebP sprite sheets and native input hooks for unfocused right-click HUD control; reduced idle CPU from ~5.7% to **1.5%–2.1%** (~28 MB private memory). |
+| [**swiftbar-ai-quota**](https://github.com/liuye0209/swiftbar-ai-quota) (`v1.1.0`) | `Python` `SwiftBar` `GitHub Actions` | Zero-dependency macOS menu bar monitor for Antigravity, Gemini CLI, and Codex CLI quotas plus local day/month/year token telemetry; modular codebase with CI, unit tests, and strict local-first privacy boundaries. |
+| [**agent-compaction-preset**](https://github.com/liuye0209/agent-compaction-preset) | `JavaScript` `Node.js CLI` `CI` | Zero-runtime-dependency CLI that writes native context-compaction policies across 6 coding agents (OpenCode, DSH, Codex CLI, Claude Code, Gemini CLI, Qwen Code) with explicit `full` vs `partial` contracts and backup/verify/restore safety. |
+| [**dsh-contextpilot**](https://github.com/liuye0209/dsh-contextpilot) (`v1.0.0`) | `JavaScript` `Node.js` `Local JSON` | Local-first memory, project-scoped retrieval, and explicit context-budget optimization plugin for DeepSeek Harness; supports atomic writes, corruption recovery, credential filtering, and archived source preservation. |
+| [**soft-raster**](https://github.com/liuye0209/soft-raster) | `C++` `Software Graphics` | Pure standard C++ software rasterizer with zero external libraries and zero OpenGL, structured across 6 stages (Bresenham lines, z-buffer + UV texturing, tangent-space normal mapping, Phong specular, shadow mapping) with deterministic numerical acceptance gates. |
+| [**career-ops-cn-intern-preset**](https://github.com/liuye0209/career-ops-cn-intern-preset) | `AI Agent Workflow` `YAML` `Markdown` | Zero-intrusion 4-file user-layer preset adapting `career-ops` for China tech internships—re-weighted intern scoring, anti-grunt-work redlines, domestic ATS/JD exemptions, and concise zh-CN outreach rules. |
+
+---
+
+## Selected Open-Source Contributions
+
+| Upstream Repository | Merged PR | Engineering Problem Solved |
+| :--- | :--- | :--- |
+| [**career-ops-hq/career-ops**](https://github.com/career-ops-hq/career-ops) (88k+ ★) | [#8822](https://github.com/career-ops-hq/career-ops/pull/8822) | Retired the `themuse` job provider following upstream's deprecation pattern after verifying HTTP 403 Cloudflare managed challenges on `/search` and `/api/public/jobs` (`+88 / -907`). |
+| [**hugohe3/ppt-master**](https://github.com/hugohe3/ppt-master) (84k+ ★) | [#363](https://github.com/hugohe3/ppt-master/pull/363) | Clarified single-directory skill setup across paired EN/ZH installation docs to prevent users from cloning the entire repository into host `skills/` directories (`+90 / -10`). |
+| [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) (5.6k+ ★) | [#134](https://github.com/INK-Q/agy-fast/pull/134) | Implemented read-only `agy-fast doctor` / `status` diagnostics for local `rules/*.local.md` overrides, surfacing per-turn token overhead, missing frontmatter, and truncation risks (`+539 / -0`). |
+| [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) (5.6k+ ★) | [#86](https://github.com/INK-Q/agy-fast/pull/86) | Refined `rules/AGENTS.md` slicing and timeout hygiene based on offline transcript telemetry to cut 8.8 KB truncation retries and `>60s` prompt-cache expirations (`+2 / -2`). |
+| [**Domush/antigravity-plugin-context-mode**](https://github.com/Domush/antigravity-plugin-context-mode) (220+ ★) | [#2](https://github.com/Domush/antigravity-plugin-context-mode/pull/2) | Added a zero-dependency `PreToolUse` hook fast-path bypass and opt-in bounded source-file allowlist with 100% backward-compatible defaults (`+998 / -317`). |
+
+---
+
+## Technical Stack
+
+| Area | Tools & Languages |
 | :--- | :--- |
-| **Languages & Mobile** | ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=111111) |
-| **AI & Automation** | ![AI Agents](https://img.shields.io/badge/AI_Agents-0F172A?style=flat-square) ![MCP Ecosystem](https://img.shields.io/badge/MCP_Ecosystem-0F172A?style=flat-square) ![Automation Workflows](https://img.shields.io/badge/Automation_Workflows-0F172A?style=flat-square) |
-| **Engineering** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Open Source](https://img.shields.io/badge/Open_Source-181717?style=flat-square&logo=github&logoColor=white) |
+| **Languages** | `TypeScript` · `JavaScript (Node.js)` · `Python` · `C++` |
+| **Systems & Desktop** | `Tauri v2` · `macOS CLI / SwiftBar` · `Zero-Dependency Runtimes` · `Software Rasterization` |
+| **AI Agent & Workflow** | `MCP Ecosystem` · `CLI Context Management` · `Hook & Diagnostic Tooling` |
+| **Engineering Practices** | `Git` · `GitHub Actions CI` · `Vitest` · `Unit & Regression Testing` |
 
 ---
 
-### Exploration & Featured Projects
-
-> *Ongoing engineering projects & open-source work / 当前探索方向与在研项目*
-
-| Project | Stack | Description | Status |
-| :--- | :--- | :--- | :--- |
-| [**career-ops-cn-intern-preset**](https://github.com/liuye0209/career-ops-cn-intern-preset)<br><sub>career-ops 国内技术实习生本土化预设</sub> | `AI Agents` `YAML` `Markdown` | Zero-intrusion user-layer preset for career-ops tailored for China tech interns, covering internship scoring, CN ATS rules, and anti-AI-slop Chinese outreach. | ![Released](https://img.shields.io/badge/v1.0.0-16A34A?style=flat-square) |
-| **Mobile C++ Learning Companion**<br><sub>移动端 C++ 辅助学习应用</sub> | `Android` `C++` | A mobile app designed to make learning C++ syntax, core concepts, and daily practice smoother on the go. | ![WIP](https://img.shields.io/badge/In_Progress-2563EB?style=flat-square) |
-| **AI Office Automation Workflows**<br><sub>AI 自动化办公工作流</sub> | `Python` `AI Agents` `MCP` | Modular agentic pipelines and MCP-powered integrations for automating repetitive document and productivity tasks. | ![Active](https://img.shields.io/badge/Active-16A34A?style=flat-square) |
-| **Interactive Visual Novel Project**<br><sub>个人视觉小说独立游戏项目</sub> | `Game Dev` `UI & Scripting` | Developing an original interactive visual novel featuring custom UI galleries, voice integration, and narrative scripting. | ![Building](https://img.shields.io/badge/Building-7C3AED?style=flat-square) |
-| **AI Tools & Plugin OSS Contributions**<br><sub>AI 工具与插件生态开源贡献</sub> | `Open Source` `PRs` | Contributing bug fixes, feature enhancements, and tooling improvements across open-source AI & plugin projects. | ![Ongoing](https://img.shields.io/badge/Ongoing-0F172A?style=flat-square) |
-
-<!-- Tip: When each project has a public repository, turn its title into a clickable link like:
-     [**Project Name**](https://github.com/liuye0209/your-repo) -->
-
----
-
-### GitHub Stats
-
-<p align="left">
-  <a href="https://github.com/liuye0209">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=liuye0209&show_icons=true&hide_border=true&bg_color=00000000&theme=github_dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=liuye0209&show_icons=true&hide_border=true&bg_color=00000000&theme=default" />
-      <img height="165" alt="Ye Liu's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=liuye0209&show_icons=true&hide_border=true&bg_color=00000000&theme=github_dark" />
-    </picture>
-  </a>
-  <a href="https://github.com/liuye0209">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=liuye0209&layout=compact&hide_border=true&bg_color=00000000&theme=github_dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=liuye0209&layout=compact&hide_border=true&bg_color=00000000&theme=default" />
-      <img height="165" alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liuye0209&layout=compact&hide_border=true&bg_color=00000000&theme=github_dark" />
-    </picture>
-  </a>
-</p>
-
----
-
-<sub>Always open to technical discussions, open-source collaboration, and future software / AI engineering opportunities.</sub>
+<sub>GitHub: [@liuye0209](https://github.com/liuye0209) · Open to technical collaboration and Software / AI Engineering internships.</sub>
