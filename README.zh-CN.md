@@ -6,7 +6,7 @@
 
 - 使用 **TypeScript**、**Python**、**Node.js** 与 **C++** 开发本地优先的开发者工具、跨 Agent CLI、macOS 效率工具与桌面应用。
 - 关注可验证的工程指标与边界处理：零外部依赖运行时、原子写入与损坏恢复、实测低资源占用、确定性数值验收门禁。
-- 活跃开源贡献者，已在 AI 工作流与开发者工具仓库（`career-ops`、`ppt-master`、`agy-fast`、`antigravity-plugin-context-mode`）合入 **5 个外部 PR**。
+- 活跃开源贡献者，持续向 AI 工作流与开发者工具仓库（`ui-ux-pro-max-skill`、`career-ops`、`ppt-master`、`agy-fast`、`antigravity-plugin-context-mode`）提交贡献。
 - 正在寻找 **软件研发 / AI 工程实习机会**。
 
 ---
@@ -17,7 +17,7 @@
 
 | 项目 | 技术栈 | 定位与核心工程亮点 |
 | :--- | :--- | :--- |
-| [**gemini-pet**](https://github.com/liuye0209/gemini-pet) (`v2.1.2`) | `TypeScript` `Tauri v2` `Vitest` | 轻量级 macOS Apple Silicon 桌面宠物应用，采用透明 Retina WebP 精灵表与原生输入监听实现后台失焦直呼右键面板；静置 CPU 从约 5.7% 降至 **1.5%–2.1%**（私有内存约 28 MB）。 |
+| [**dsh-shell-bridge**](https://github.com/liuye0209/dsh-shell-bridge) (`v1.2.1`) | `JavaScript` `Node.js` `PowerShell` | 面向 Windows DSH + PowerShell 的执行前语法守卫插件：在官方 `tools/pre-execute` 钩子上识别 POSIX/Bash 写法冲突，按 `deny > ask > allow` 单调聚合给出拦截/询问/放行决策，带语法上下文防误报过滤与 24 项通过测试。 |
 | [**swiftbar-ai-quota**](https://github.com/liuye0209/swiftbar-ai-quota) (`v1.2.0`) | `Python` `SwiftBar` `GitHub Actions` | 零依赖 macOS 状态栏配额与本地 Token 统计工具（支持 Antigravity、Gemini CLI、Codex CLI），模块化拆分并配备 CI、单元测试与本地隐私隔离机制。 |
 | [**agent-compaction-preset**](https://github.com/liuye0209/agent-compaction-preset) | `JavaScript` `Node.js CLI` `CI` | 零运行时依赖 CLI，用统一策略配置 6 大编码 Agent（OpenCode、DSH、Codex CLI、Claude Code、Gemini CLI、Qwen Code）原生上下文压缩参数，显式区分 `full` / `partial` 能力并提供备份、校验与恢复机制。 |
 | [**dsh-contextpilot**](https://github.com/liuye0209/dsh-contextpilot) (`v1.0.0`) | `JavaScript` `Node.js` `Local JSON` | 面向 DeepSeek Harness 的本地优先记忆、项目隔离检索与显式上下文预算优化插件；支持原子写入、损坏恢复、凭据过滤与原始压缩档案保留。 |
@@ -26,10 +26,12 @@
 
 ---
 
-## 代表性开源贡献（已合并 PR）
+## 代表性开源贡献
 
 | 上游项目 | 已合并 PR | 解决的真实工程问题 |
 | :--- | :--- | :--- |
+| [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (164k+ ★) | [#677](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/677) | 修复 `--design-system` 模式静默忽略写文件参数（`--page` / `--output-dir` / `--force`）却以 0 退出的问题；现按 `--persist` / `--preview` 校验并补回归测试（`+177 / -0`）。 |
+| [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (164k+ ★) | [#676](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/676) | 修复 CLI 平台检测在各平台未共同共享 `.agents` 时误推荐 `codex` 的问题；仅当全部已检测平台都属于共享 `.agents` 组时才推荐，并补单元测试（`+60 / -8`）。 |
 | [**career-ops-hq/career-ops**](https://github.com/career-ops-hq/career-ops) (88k+ ★) | [#8822](https://github.com/career-ops-hq/career-ops/pull/8822) | 验证 `/search` 与 `/api/public/jobs` 均返回 HTTP 403 Cloudflare 质询后，按上游下线规范完整移除 `themuse` 数据源（`+88 / -907`）。 |
 | [**hugohe3/ppt-master**](https://github.com/hugohe3/ppt-master) (84k+ ★) | [#363](https://github.com/hugohe3/ppt-master/pull/363) | 同步修复中英双语安装文档，澄清单目录 Skill 安装方式，避免用户误将整仓克隆进宿主 `skills/` 目录（`+90 / -10`）。 |
 | [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) (5.6k+ ★) | [#134](https://github.com/INK-Q/agy-fast/pull/134) | 为 `agy-fast doctor` / `status` 增加 `rules/*.local.md` 本地覆盖规则只读诊断，暴露每轮 Prompt Token 开销、缺失 Frontmatter 与截断风险（`+539 / -0`）。 |
