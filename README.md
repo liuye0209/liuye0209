@@ -6,7 +6,7 @@ English | [简体中文](./README.zh-CN.md)
 
 - Builds local-first developer tools, cross-agent CLIs, macOS utilities, and desktop apps in **TypeScript**, **Python**, **Node.js**, and **C++**.
 - Prioritizes verifiable engineering tradeoffs: zero-dependency runtimes, atomic state recovery, measured idle footprint, and deterministic test gates.
-- Active open-source contributor with **5 merged PRs** across AI tooling and workflow repositories (`career-ops`, `ppt-master`, `agy-fast`, `antigravity-plugin-context-mode`).
+- Active open-source contributor to AI tooling and workflow repositories (`ui-ux-pro-max-skill`, `career-ops`, `ppt-master`, `agy-fast`, `antigravity-plugin-context-mode`).
 - Open to **Software Engineering / AI Engineering Internships**.
 
 ---
@@ -17,7 +17,7 @@ English | [简体中文](./README.zh-CN.md)
 
 | Project | Stack | Engineering Focus & Highlights |
 | :--- | :--- | :--- |
-| [**gemini-pet**](https://github.com/liuye0209/gemini-pet) (`v2.1.2`) | `TypeScript` `Tauri v2` `Vitest` | Lightweight macOS Apple Silicon desktop pet using transparent Retina WebP sprite sheets and native input hooks for unfocused right-click HUD control; reduced idle CPU from ~5.7% to **1.5%–2.1%** (~28 MB private memory). |
+| [**dsh-shell-bridge**](https://github.com/liuye0209/dsh-shell-bridge) (`v1.2.1`) | `JavaScript` `Node.js` `PowerShell` | Pre-execute PowerShell syntax guard plugin for DeepSeek Harness (DSH) on Windows: detects POSIX/Bash conflicts on the official `tools/pre-execute` hook and returns monotonic `deny > ask > allow` decisions, with context-aware false-positive filtering and 24 passing tests. |
 | [**swiftbar-ai-quota**](https://github.com/liuye0209/swiftbar-ai-quota) (`v1.2.0`) | `Python` `SwiftBar` `GitHub Actions` | Zero-dependency macOS menu bar monitor for Antigravity, Gemini CLI, and Codex CLI quotas plus local day/month/year token telemetry; modular codebase with CI, unit tests, and strict local-first privacy boundaries. |
 | [**agent-compaction-preset**](https://github.com/liuye0209/agent-compaction-preset) | `JavaScript` `Node.js CLI` `CI` | Zero-runtime-dependency CLI that writes native context-compaction policies across 6 coding agents (OpenCode, DSH, Codex CLI, Claude Code, Gemini CLI, Qwen Code) with explicit `full` vs `partial` contracts and backup/verify/restore safety. |
 | [**dsh-contextpilot**](https://github.com/liuye0209/dsh-contextpilot) (`v1.0.0`) | `JavaScript` `Node.js` `Local JSON` | Local-first memory, project-scoped retrieval, and explicit context-budget optimization plugin for DeepSeek Harness; supports atomic writes, corruption recovery, credential filtering, and archived source preservation. |
@@ -30,6 +30,8 @@ English | [简体中文](./README.zh-CN.md)
 
 | Upstream Repository | Merged PR | Engineering Problem Solved |
 | :--- | :--- | :--- |
+| [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (164k+ ★) | [#677](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/677) | Fixed `--design-system` mode silently ignoring file-write flags (`--page` / `--output-dir` / `--force`) and exiting 0; now validates them against `--persist` / `--preview` with regression tests (`+177 / -0`). |
+| [**nextlevelbuilder/ui-ux-pro-max-skill**](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) (164k+ ★) | [#676](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/pull/676) | Fixed CLI platform detection wrongly suggesting `codex` when detected platforms do not all share `.agents`; only suggests it when every detected platform belongs to the shared-`.agents` group, with unit tests (`+60 / -8`). |
 | [**career-ops-hq/career-ops**](https://github.com/career-ops-hq/career-ops) (88k+ ★) | [#8822](https://github.com/career-ops-hq/career-ops/pull/8822) | Retired the `themuse` job provider following upstream's deprecation pattern after verifying HTTP 403 Cloudflare managed challenges on `/search` and `/api/public/jobs` (`+88 / -907`). |
 | [**hugohe3/ppt-master**](https://github.com/hugohe3/ppt-master) (84k+ ★) | [#363](https://github.com/hugohe3/ppt-master/pull/363) | Clarified single-directory skill setup across paired EN/ZH installation docs to prevent users from cloning the entire repository into host `skills/` directories (`+90 / -10`). |
 | [**INK-Q/agy-fast**](https://github.com/INK-Q/agy-fast) (5.6k+ ★) | [#134](https://github.com/INK-Q/agy-fast/pull/134) | Implemented read-only `agy-fast doctor` / `status` diagnostics for local `rules/*.local.md` overrides, surfacing per-turn token overhead, missing frontmatter, and truncation risks (`+539 / -0`). |
