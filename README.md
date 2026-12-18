@@ -1,5 +1,3 @@
-English | [简体中文](./README.zh-CN.md)
-
 # Ye Liu
 
 **Software Engineering Undergrad · AI Agent Tooling, Developer CLIs & Systems Fundamentals**
